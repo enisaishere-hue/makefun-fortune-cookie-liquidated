@@ -27,6 +27,8 @@ LINE = (
     "He is already inside your house."
 )
 
+# Verified by running main.py: entry.txt holds this 90-character line
+# plus one trailing newline (91 bytes), inside the bounty gate of 1..160.
 MAX_CHARS = 160
 
 
