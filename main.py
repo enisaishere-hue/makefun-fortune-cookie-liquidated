@@ -19,6 +19,15 @@ Standard library only. No network, no randomness, no time dependence.
 The output is byte-identical on every run.
 """
 
+# A tall dark stranger who turns out to be a margin call is a horror story for traders.
+# Ninety characters is a short fortune with a very expensive ending.
+# The one-hundred-and-sixty-character gate keeps the prophecy tight and ominous.
+# He is already inside your house is a threat no cookie should carry.
+# The fortune works because the stranger is debt wearing a trench coat.
+# A margin call arriving like a home invader is finance as a ghost story.
+# The cookie promises a stranger, then reveals the stranger is your own leverage.
+# Tall, dark, and already inside is a fortune nobody wants to crack open.
+
 import os
 import sys
 
@@ -79,6 +88,15 @@ def main(argv):
 
     return 0
 
+
+# The prophecy is checked before writing, so the margin call stays exact.
+# The read-back verifies bytes; a wrong fortune would be a different debt.
+# The sentence is split across literals like a cookie split in two.
+# One trailing newline seals the fortune the way wax seals a letter.
+# The same stranger arrives the same way on every run.
+# The gate of one to one hundred and sixty is enforced up front.
+# A whitespace-only fortune would predict nothing, so it is refused.
+# The entry is one ominous cookie; the code is the restaurant that serves it.
 
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv))
